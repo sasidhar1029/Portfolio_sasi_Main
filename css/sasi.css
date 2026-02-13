@@ -1,0 +1,221 @@
+/* ===== Reset & Fonts ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== Navbar ===== */
+header {
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+  padding: 15px 0;
+}
+
+nav {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #00bcd4;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00bcd4;
+}
+
+/* ===== Hero Section ===== */
+.home {
+  height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero {
+  max-width: 600px;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.hero-img {
+  width: 220px;             /* Bigger size */
+  height: 220px;
+  border-radius: 50%;       /* Make it round — remove if you want square */
+  border: 3px solid #00bcd4;
+  object-fit: cover;        /* Keeps your face centered */
+  box-shadow: 0 0 25px rgba(0, 188, 212, 0.6);
+}
+
+
+.hero h1 {
+  font-size: 2.4em;
+}
+
+.hero span {
+  color: #00bcd4;
+}
+
+.role {
+  font-size: 1.1em;
+  color: #b3e5fc;
+  margin: 10px 0;
+}
+
+.hero p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+.btn, .btn-outline {
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 5px;
+  margin: 5px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.btn {
+  background: #00bcd4;
+  color: white;
+}
+
+.btn-outline {
+  border: 2px solid #00bcd4;
+  color: #00bcd4;
+}
+
+.btn:hover {
+  background: #0097a7;
+  transform: scale(1.05);
+}
+
+.btn-outline:hover {
+  background: #00bcd4;
+  color: white;
+}
+
+/* Floating image animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== About Section ===== */
+.about {
+  padding: 80px 10%;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.about h2 {
+  margin-bottom: 30px;
+  color: #203a43;
+}
+
+.about-text p {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 1.1em;
+}
+
+/* ===== Projects Section ===== */
+.projects {
+  padding: 80px 10%;
+  text-align: center;
+  background: white;
+}
+
+.projects h2 {
+  margin-bottom: 30px;
+  color: #203a43;
+}
+
+.project-list {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: #f8f8f8;
+  border-radius: 10px;
+  padding: 20px;
+  width: 260px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== Contact Section ===== */
+.contact {
+  padding: 70px 10%;
+  background: #203a43;
+  color: white;
+  text-align: center;
+}
+
+.contact a {
+  color: #00bcd4;
+  text-decoration: none;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  nav ul { display: none; }
+  .project-list { flex-direction: column; align-items: center; }
+  .hero h1 { font-size: 1.8em; }
+}
